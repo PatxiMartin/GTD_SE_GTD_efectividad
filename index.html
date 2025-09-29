@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión del Tiempo vs Efectividad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Header con contador de diapositivas -->
+        <header class="presentation-header">
+            <div class="slide-counter">
+                <span id="current-slide">1</span> / <span id="total-slides">7</span>
+            </div>
+        </header>
+
+        <!-- Contenedor de diapositivas -->
+        <main class="slides-container">
+            <!-- Escena 1: Presentador en cámara -->
+            <section class="slide active" data-slide="1">
+                <div class="slide-content">
+                    <div class="presenter-icon">
+                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                    <h1>Gestión del Tiempo vs Efectividad</h1>
+                    <p class="slide-text">
+                        Te voy a contar algo sobre un tema que a todos nos preocupa: cómo aprovechar mejor nuestro tiempo. 
+                        Pero ojo, <strong>no es lo mismo gestionar el tiempo que ser efectivo</strong>. 
+                        <em>¿Sabes cuál es la diferencia?</em>
+                    </p>
+                </div>
+            </section>
+
+            <!-- Escena 2: Gestión del tiempo -->
+            <section class="slide" data-slide="2">
+                <div class="slide-content">
+                    <h2>Gestión del Tiempo</h2>
+                    <div class="visual-elements">
+                        <div class="clock-icon">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12,6 12,12 16,14"></polyline>
+                            </svg>
+                        </div>
+                        <div class="calendar-icon">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                        </div>
+                        <div class="tasks-icon">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 11l3 3L22 4"></path>
+                                <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="slide-text">
+                        Cuando hablamos de gestión del tiempo, nos referimos a cómo organizamos, planeamos y priorizamos 
+                        nuestras actividades durante el día. Es la habilidad de <strong>DECIDIR QUÉ HACER</strong>, 
+                        <strong>CUÁNDO</strong> hacerlo y <strong>CUÁNTO</strong> tiempo dedicarle.
+                    </p>
+                    <p class="note">(aunque esto último es a veces muy difícil)</p>
+                </div>
+            </section>
+
+            <!-- Escena 3: Estar ocupado vs ser efectivo -->
+            <section class="slide" data-slide="3">
+                <div class="slide-content">
+                    <h2>Estar Ocupado ≠ Ser Efectivo</h2>
+                    <div class="comparison-visual">
+                        <div class="path busy-path">
+                            <h3>Muchas Tareas</h3>
+                            <div class="task-items">
+                                <span class="task">📧</span>
+                                <span class="task">📞</span>
+                                <span class="task">📋</span>
+                                <span class="task">📝</span>
+                                <span class="task">📊</span>
+                            </div>
+                        </div>
+                        <div class="vs-divider">VS</div>
+                        <div class="path results-path">
+                            <h3>Resultados Importantes</h3>
+                            <div class="result-icon">🎯</div>
+                        </div>
+                    </div>
+                    <p class="slide-text">
+                        Pero aquí viene la clave: gestionar el tiempo no garantiza que seamos efectivos. 
+                        Lo repito, <strong class="emphasis">NO GARANTIZA QUE SEAMOS EFECTIVOS</strong>. 
+                        Podemos estar muy ocupados, tener la agenda llena, y aun así no obtener los resultados que realmente importan.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Escena 4: Productividad = Resultados / Recursos -->
+            <section class="slide" data-slide="4">
+                <div class="slide-content">
+                    <h2>Productividad, Eficacia y Eficiencia</h2>
+                    <div class="formula-box">
+                        <div class="formula">
+                            Productividad = <span class="fraction">Resultados / Recursos</span>
+                        </div>
+                    </div>
+                    <p class="slide-text">
+                        La productividad es producir más resultados utilizando los mismos recursos, o menos. 
+                        Y dentro de ella entran dos conceptos importantes: <strong>eficacia</strong> y <strong>eficiencia</strong>.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Escena 5: Ejemplo visual con dos empleados -->
+            <section class="slide" data-slide="5">
+                <div class="slide-content">
+                    <h2>Eficiencia vs Eficacia</h2>
+                    <div class="employees-comparison">
+                        <div class="employee">
+                            <div class="employee-icon">
+                                <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="12" cy="7" r="4"></circle>
+                                </svg>
+                            </div>
+                            <h3>Persona A</h3>
+                            <p>Trabaja rápido, responde <strong>100 correos</strong> en una mañana.</p>
+                            <div class="label efficient">Eficiente</div>
+                        </div>
+                        <div class="employee">
+                            <div class="employee-icon">
+                                <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="12" cy="7" r="4"></circle>
+                                </svg>
+                            </div>
+                            <h3>Persona B</h3>
+                            <p>En la misma mañana consigue <strong>cerrar un acuerdo clave</strong> con un cliente.</p>
+                            <div class="label effective">Eficaz</div>
+                        </div>
+                    </div>
+                    <div class="explanation">
+                        <p><strong>¿Quién fue más productivo?</strong></p>
+                        <ul>
+                            <li>La persona A fue <strong>eficiente</strong>: hizo muchas tareas en poco tiempo.</li>
+                            <li>La persona B fue <strong>eficaz</strong>: logró un resultado relevante, aunque quizá hizo menos cosas.</li>
+                        </ul>
+                        <p class="conclusion">
+                            La verdadera efectividad une ambos mundos: hacer las cosas bien (eficiencia), 
+                            pero sobre todo <strong>las cosas correctas (eficacia)</strong>.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Escena 6: La clave de la efectividad -->
+            <section class="slide" data-slide="6">
+                <div class="slide-content">
+                    <div class="key-icon">
+                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 11-7.78 7.78 5.5 5.5 0 017.78-7.78zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path>
+                        </svg>
+                    </div>
+                    <h2>La Clave de la Efectividad</h2>
+                    <p class="slide-text">
+                        Entonces, la gestión del tiempo es <strong>la herramienta</strong>, pero la efectividad es 
+                        <strong>el objetivo</strong>. Porque no se trata solo de hacer más, sino de 
+                        <strong>hacer lo que realmente genera valor</strong>.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Escena 7: Mensaje final motivador -->
+            <section class="slide" data-slide="7">
+                <div class="slide-content">
+                    <h2>Recuerda:</h2>
+                    <ul class="key-points">
+                        <li>
+                            <span class="bullet">✓</span>
+                            <strong>Gestiona tu tiempo</strong>&nbsp; para organizarte mejor.
+                        </li>
+                        <li>
+                            <span class="bullet">✓</span>
+                            Busca &nbsp;<strong>la eficiencia</strong>&nbsp; para aprovechar tus recursos.
+                        </li>
+                        <li>
+                            <span class="bullet">✓</span>
+                            Pero sobre todo, trabaja <strong>EN TU EFICACIA</strong> para alcanzar los resultados que realmente cuentan.
+                        </li>
+                    </ul>
+                    <div class="final-message">
+                        <p>
+                            Al final, ser efectivo es encontrar el equilibrio entre <strong>hacer más</strong>... 
+                            y <strong>hacer lo que importa</strong>.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Controles de navegación -->
+        <footer class="navigation-controls">
+            <button id="prev-btn" class="btn btn--secondary" disabled>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15,18 9,12 15,6"></polyline>
+                </svg>
+                Anterior
+            </button>
+            <button id="next-btn" class="btn btn--primary">
+                Siguiente
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9,18 15,12 9,6"></polyline>
+                </svg>
+            </button>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
